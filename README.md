@@ -1,0 +1,159 @@
+# SRB measures and transfer operators
+
+Programs, data and figures for the paper
+
+> Abdoulaye Thiam, **Transfer Operators with Spectral Gap, SRB Measures, the Pesin Formula, Volume Lemmas, and Sharp Stability Estimates for Axiom A Diffeomorphisms**, preprint, 2026. Part IV of a six-part series on the thermodynamic formalism of hyperbolic dynamical systems. A first version is [arXiv:2604.18929](https://arxiv.org/abs/2604.18929).
+
+Author: Abdoulaye Thiam, School of Mathematics and Natural Sciences, Allen University, Columbia, SC 29204, USA, athiam@allenuniversity.edu
+
+<p align="center"><img src="figures/srb_measures.png" width="860" alt="Densities of 100 million points of forward and of backward orbits on the torus"></p>
+
+## Abstract of the paper
+
+This Part carries the thermodynamic formalism of subshifts of finite type of Part I over to basic sets of diffeomorphisms, by means of the Markov coding of Part III. The main theorems of the classical theory are proved with closed formulas for their constants: the stability of hyperbolic sets, the spectral gap of the transfer operator of a Hölder potential, the equivalence of three characterizations of its Gibbs measure, the volume lemmas of Bowen and Ruelle for diffeomorphisms of class C^(1+β), the characterization of attractors, and the entropy formula for Sinai-Ruelle-Bowen measures. These constants are uniform, but far from sharp. The new results concern optimal exponents and better constants. If a Hölder potential φ is known up to an error ε in the uniform norm, the largest possible error of the average of a Hölder function G with respect to its equilibrium state is given by an exact formula. It is asymptotic to 2σ_φ(G)ε^(1/2), where σ_φ²(G) is the asymptotic variance. If the diffeomorphism is perturbed, and the perturbation has the size ε in the C¹ distance, the averages of functions with Hölder exponent α change by at most a constant times ε^α(log(1/ε))^(1/2), and the exponent α is the best possible. For attractors this compares the time averages of a system with those of an approximate model. We compute the derivative of the pressure along a family of diffeomorphisms. We prove the Gibbs property on Bowen balls with constants which depend on the regularity of the potential and on the gaps in the specification property, but not on a Markov partition, and we bound the rate of equidistribution of weighted periodic orbits. This is Part IV of a six-part series on the thermodynamic formalism of hyperbolic dynamical systems.
+
+**Key words:** SRB measures, transfer operators, stability of hyperbolic sets, Gibbs measures, volume lemma, spectral gap.  
+**MSC 2020:** 37D20, 37A25, 37C20, 37C40, 37D35.
+
+## What is computed here
+
+The paper carries the thermodynamic formalism over to Axiom A diffeomorphisms. The Sinai-Ruelle-Bowen (SRB) measure describes the time averages of almost every orbit near an attractor; the paper proves its characterizations, the volume lemmas and the entropy formula with explicit constants, and it finds the best exponents in the stability of averages. The programs compute the examples:
+
+- the SRB measures of the maps f_δ(x₁, x₂) = (2x₁ + x₂ + δ sin(2πx₁)/(2π), x₁ + x₂) of the torus and of their inverses, their Lyapunov exponents and their entropy (Pesin formula);
+- the conjugacy between the automorphism with the matrix (2 1; 1 1) and an area-preserving perturbation, found along orbits;
+- exact volumes of Bowen balls, numbers of periodic points, and the rate at which volume escapes from a horseshoe;
+- the largest change of an average when the potential is changed by at most ε: the exact function and its law 2σε^(1/2);
+- two examples which show that the exponents of the stability theorems are the best possible: the translation of a Cantor set, and a conjugacy of Weierstrass type.
+
+## Figures
+
+<p align="center"><img src="figures/srb_measures.png" width="900" alt="Densities of 100 million points of forward and of backward orbits on the torus"></p>
+
+**Figure 1.** The SRB measures of f_δ with δ = 0.9 (a) and of its inverse (b): the density of 10⁸ points of 40 000 orbits on a grid of 240 × 240 cells (values above 3 have the darkest colour). The points of forward orbits accumulate along unstable manifolds, those of backward orbits along stable manifolds. Both measures are singular.
+
+<p align="center"><img src="figures/lyapunov_exponents.png" width="900" alt="Entropy, sum of the Lyapunov exponents, and an average as functions of the parameter"></p>
+
+**Figure 2.** The SRB measure of f_δ as a function of δ, from simulations of 20 000 orbits with 3000 steps for each δ. (a) By the Pesin formula its entropy is the positive exponent χ₁; it is smaller than the topological entropy 0.9624, which does not depend on δ. (b) The sum of the exponents is negative for δ > 0: the volume is contracted. (c) The average of cos(2πx₁), with two standard errors.
+
+<p align="center"><img src="figures/conjugacy.png" width="900" alt="Stable and unstable lines of a torus automorphism and their images for a perturbed map"></p>
+
+**Figure 3.** Structural stability. (a) Pieces of the stable and of the unstable line of the fixed point of the automorphism, and the square R1 of its Markov partition. (b) Their images under the conjugacy h with the area-preserving map g_δ, δ = 0.6, which are the stable and the unstable manifold of its fixed point.
+
+<p align="center"><img src="figures/bowen_balls.png" width="900" alt="Bowen balls of a torus automorphism and their exact volumes"></p>
+
+**Figure 4.** The Volume Lemma in an exact example. (a) The Bowen balls B_n(x, ε) for n = 1, 2, 3 in the coordinates of the unstable and the stable direction. (b) The same sets after rescaling of the unstable coordinate. (c) The volume, divided by φ²ε² exp(S_nφ^u), lies between 4/(1 + φ^(-4(n-1))) and 4.
+
+<p align="center"><img src="figures/periodic_points.png" width="900" alt="Periodic points of a torus automorphism of periods 4 and 5 and the errors of their numbers"></p>
+
+**Figure 5.** Periodic points of the automorphism. (a), (b) The 45 points with f⁴(x) = x and the 121 points with f⁵(x) = x, with one orbit each. (c) The relative errors of the numbers of periodic points: e^(-2nh) for the coding shift, but only 2e^(-nh) for the torus, because the fixed point has three codes.
+
+<p align="center"><img src="figures/affine_horseshoe.png" width="900" alt="Strips of points that stay in a square for one, two and three steps"></p>
+
+**Figure 6.** Escape of volume from a horseshoe (Example 7.7). The points whose first n iterates stay in the square form 2ⁿ strips of the total area (36/25)(2/3)ⁿ; the factor 2/3 is exp P(φ^u).
+
+<p align="center"><img src="figures/sharp_stability.png" width="900" alt="Largest change of an average as a function of the size of the perturbation"></p>
+
+**Figure 7.** Sharp stability (Main Theorem 8.1). The largest change of the average of G when the potential is changed by at most ε in the uniform norm, in three examples. It follows the law 2σε^(1/2) until it reaches the largest possible value, at ε = 0.063, 0.178 and 0.241.
+
+<p align="center"><img src="figures/cantor_translation.png" width="900" alt="Construction of the Cantor set and the log-periodic change of an average under translation"></p>
+
+**Figure 8.** The exponent α is the best possible (Example 8.5). (a) The middle-third Cantor set C and the distances of the points of C + 1/18 from C. (b) When the system is translated by t, the average of dist(·, C)^α changes by t^α times a function of log t with the period log 3.
+
+<p align="center"><img src="figures/weierstrass_conjugacy.png" width="900" alt="A conjugacy that is only Hölder continuous, on the torus and along the unstable line"></p>
+
+**Figure 9.** The exponent of the conjugacy is the best possible (Proposition 8.9). (a) The function ψ(y) = -Σ a^(-k-1) cos(2π(B^k y)₁) on the torus, a = φ, B = (2 1; 1 1). (b) Its values along the unstable line of 0. (c) The difference ψ(te') - ψ(0) lies between two multiples of t^(1/2).
+
+## Tables
+
+The program `check_tables.py` compares 28 statements of the paper (numbers and bounds) with the values computed here; all agree (`data/printed_and_computed.csv`).
+
+Constants of the automorphism f_C with the matrix (2 1; 1 1), φ = (1 + √5)/2 (from Table 2 of the paper):
+
+| Quantity | Value |
+|---|---|
+| hyperbolicity constant | φ⁻² = 0.3819... |
+| Lipschitz constant | φ² = 2.6180... |
+| expansiveness constant | 1/(20√2 φ²) = 0.01350... |
+| stability threshold | 1/(480√2 φ²) = 5.62... · 10⁻⁴ |
+| Hölder exponent of the conjugacy | log 2/(2 log φ) = 0.7202... |
+| topological entropy | 2 log φ = 0.9624... |
+| second eigenvalue on functions of one symbol | φ⁻⁴ = 0.1458... |
+| volume of Bowen balls, ε⁻² vol(B_n) e^(-S_nφ^u) | between 8.22 and 10.48 |
+| points of period n | φ²ⁿ + φ⁻²ⁿ - 2 |
+
+The law of the largest change of an average, 2σε^(1/2) (from Table 4 and Section 8.1):
+
+| Example | 2σ | largest possible change | reached at ε |
+|---|---:|---:|---:|
+| golden mean shift, φ = 0 | 0.60 | 0.276 | 0.241 |
+| Bernoulli potential, p = 0.7 | 0.92 | 0.3 | 0.178 |
+| potential of Ising type, β = 1 | 5.44 | 1 | 0.063 |
+
+Lyapunov exponents of the SRB measure of f_δ (simulation, standard errors below 0.0003; `data/lyapunov_exponents.csv`):
+
+| δ | χ₁ = entropy | χ₁ + χ₂ |
+|---:|---:|---:|
+| 0.0 | 0.9624 | 0.0000 |
+| 0.2 | 0.9616 | -0.0102 |
+| 0.4 | 0.9594 | -0.0425 |
+| 0.6 | 0.9557 | -0.1045 |
+| 0.8 | 0.9506 | -0.2194 |
+| 0.9 | 0.9477 | -0.3242 |
+
+## Contents
+
+| File | Contents |
+|---|---|
+| `srb_measures.py` | All computations: orbits and densities, Lyapunov exponents, conjugacy, Bowen balls, periodic points, largest change of averages, Cantor set, function ψ |
+| `make_data.py` | Writes the tables of `data/` |
+| `figures.py` | Draws the figures of `figures/` |
+| `plotstyle.py` | Colours and letters of the figures |
+| `check_tables.py` | Compares the numbers and bounds of the paper with the computed values |
+| `data/srb_density_forward.csv` | Density of forward orbits, δ = 0.9, 240 rows (x₁) and 240 columns (x₂) |
+| `data/srb_density_backward.csv` | The same for backward orbits |
+| `data/lyapunov_exponents.csv` | Exponents and the average of cos(2πx₁) with standard errors, 20 values of δ |
+| `data/bowen_balls.csv` | Exact volumes of the Bowen balls and their bounds |
+| `data/periodic_points.csv` | The points of period 4 and of period 5 |
+| `data/periodic_point_counts.csv` | Numbers of periodic points and relative errors |
+| `data/affine_horseshoe_area.csv` | Areas of the strips of the affine horseshoe |
+| `data/largest_change.csv` | Largest change of an average and its law, three examples |
+| `data/cantor_translation.csv` | Change of the average under translation of the Cantor set |
+| `data/psi_on_the_unstable_line.csv` | The function ψ along the unstable line |
+| `data/psi_near_zero.csv` | ψ(te') - ψ(0) for small t |
+| `data/printed_and_computed.csv` | The printed numbers beside the computed ones |
+
+## How to repeat the computations
+
+```
+pip install -r requirements.txt
+python srb_measures.py        # prints the main numbers
+python make_data.py           # writes data/ (about two minutes; the simulations use fixed seeds)
+python figures.py             # draws figures/
+python check_tables.py        # compares with the paper
+```
+
+## The six Parts
+
+| Part | Title | Programs and data |
+|---|---|---|
+| I | Equivalent Characterizations, Limit Theorems, and Sharp Stability Estimates for Gibbs Measures on Subshifts of Finite Type with Explicit Constants | [Gibbs-Measures-Explicit-Constants](https://github.com/Abdoulaye2210/Gibbs-Measures-Explicit-Constants) |
+| II | The Convex-Analytic Structure of Topological Pressure, Variational Principles, Equilibrium States, and Phase Transitions in the Thermodynamic Formalism of Dynamical Systems | [Topological-Pressure-and-Phase-Transitions](https://github.com/Abdoulaye2210/Topological-Pressure-and-Phase-Transitions) |
+| III | From Uniform Hyperbolicity to Symbolic Dynamics through Shadowing, Markov Partitions, and the Coding of Axiom A Diffeomorphisms with Explicit Constants | [Shadowing-and-Markov-Partitions](https://github.com/Abdoulaye2210/Shadowing-and-Markov-Partitions) |
+| IV | Transfer Operators with Spectral Gap, SRB Measures, the Pesin Formula, Volume Lemmas, and Sharp Stability Estimates for Axiom A Diffeomorphisms | this repository |
+| V | Statistical Limit Theorems for Axiom A Diffeomorphisms, from Exponential Mixing to the Central Limit Theorem, Large Deviations, and Concentration Inequalities | [Limit-Theorems-for-Axiom-A-Diffeomorphisms](https://github.com/Abdoulaye2210/Limit-Theorems-for-Axiom-A-Diffeomorphisms) |
+| VI | Livšic Rigidity, Dimension and Multifractal Analysis, Conditional Measures, and Fluctuation Theorems with the Gallavotti-Cohen Symmetry for Axiom A Diffeomorphisms | [Multifractal-Analysis-and-Fluctuation-Theorems](https://github.com/Abdoulaye2210/Multifractal-Analysis-and-Fluctuation-Theorems) |
+
+## Citation
+
+```bibtex
+@misc{Thiam2026PartIV,
+  author = {Abdoulaye Thiam},
+  title  = {Transfer Operators with Spectral Gap, SRB Measures, the Pesin Formula, Volume Lemmas, and Sharp Stability Estimates for Axiom A Diffeomorphisms},
+  year   = {2026},
+  note   = {Part IV of a six-part series on the thermodynamic formalism of hyperbolic dynamical systems. Preprint},
+  eprint = {2604.18929},
+  archivePrefix = {arXiv}
+}
+```
+
+The programs and the data are under the MIT license (`LICENSE`).
