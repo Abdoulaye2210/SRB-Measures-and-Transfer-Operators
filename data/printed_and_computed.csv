@@ -1,0 +1,29 @@
+place in the paper,quantity,printed,computed,agrees
+Table 2,hyperbolicity constant,0.3819,0.38196601,yes
+Table 2,Lipschitz constant,2.6180,2.618034,yes
+Table 2,expansiveness constant,0.01350,0.013504538,yes
+Table 2,stability threshold,5.62e-4,0.00056268908,yes
+Table 2,Hoelder exponent of h,0.7202,0.72021005,yes
+Table 2,topological entropy,0.9624,0.96242365,yes
+Table 2,second eigenvalue,0.1458,0.14589803,yes
+Figure 7,number of the points of period 4,45,45,yes
+Table 2,"the same from phi^(2n) + phi^(-2n) - 2, n = 4",45,45,yes
+Figure 7,number of the points of period 5,121,121,yes
+Table 2,"the same from phi^(2n) + phi^(-2n) - 2, n = 5",121,121,yes
+Table 3,smallest normalized volume of a Bowen ball,at least 8.22,8.2247963,yes
+Table 3,largest normalized volume of a Bowen ball,at most 10.48,10.472136,yes
+Figure 10,"area of the strips, n = 1",0.96,0.96,yes
+Figure 10,"area of the strips, n = 2",0.64,0.64,yes
+Figure 10,"area of the strips, n = 3",0.426,0.42666667,yes
+Table 4,"2 sigma, golden mean",0.60,0.59813951,yes
+Section 8.1,"epsilon for the largest possible change, golden mean",0.241,0.24060591,yes
+Theorem 8.1,"change / epsilon^(1/2) for epsilon = 1e-7, golden mean",0.60,0.5981816,yes
+Table 4,"2 sigma, Bernoulli",0.92,0.91651514,yes
+Section 8.1,"epsilon for the largest possible change, Bernoulli",0.178,0.17833747,yes
+Theorem 8.1,"change / epsilon^(1/2) for epsilon = 1e-7, Bernoulli",0.92,0.91643075,yes
+Table 4,"2 sigma, Ising",5.44,5.4365637,yes
+Section 8.1,"epsilon for the largest possible change, Ising",0.063,0.063464006,yes
+Theorem 8.1,"change / epsilon^(1/2) for epsilon = 1e-7, Ising",5.44,5.4365613,yes
+Section 8.5,smallest (psi(t) - psi(0)) / t^(1/2),at least 2.6,2.6387793,yes
+Section 8.5,largest (psi(t) - psi(0)) / t^(1/2),at most 5.1,5.0055315,yes
+Section 6.2,error of h(f_C(x)) = g(h(x)) at 200 points,at most 1e-9,5.4821037e-11,yes
