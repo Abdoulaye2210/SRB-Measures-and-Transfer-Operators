@@ -1,0 +1,65 @@
+ok   dis_inv is the inverse of dis
+ok   fig:srb_orbits: two lists of 3000 points
+ok   fig:srb_orbits: forward and backward orbit   0.0023, 0.0021
+ok   mean of -log|det Df| along the two orbits: positive and negative   0.324, -0.241
+ok   largest and smallest density on a grid of 20 x 20 squares   6.87, 0.05; 4.86, 0.01
+ok   h(f_C(x)) = g(h(x))   9.2e-11
+ok   largest displacement |h(x) - x|   0.086
+ok   the cone conditions for g
+ok   fig:perturbed_partition: unstable_line   24 points
+ok   fig:perturbed_partition: unstable_image0   5 points
+ok   fig:perturbed_partition: unstable_image1   2 points
+ok   fig:perturbed_partition: unstable_image2   3 points
+ok   fig:perturbed_partition: unstable_image3   3 points
+ok   fig:perturbed_partition: unstable_image4   4 points
+ok   fig:perturbed_partition: unstable_image5   5 points
+ok   fig:perturbed_partition: unstable_image6   5 points
+ok   fig:perturbed_partition: unstable_image7   4 points
+ok   fig:perturbed_partition: unstable_image8   3 points
+ok   fig:perturbed_partition: unstable_image9   3 points
+ok   fig:perturbed_partition: unstable_image10   2 points
+ok   fig:perturbed_partition: unstable_image11   5 points
+ok   fig:perturbed_partition: stable_line   24 points
+ok   fig:perturbed_partition: stable_image0   5 points
+ok   fig:perturbed_partition: stable_image1   2 points
+ok   fig:perturbed_partition: stable_image2   13 points
+ok   fig:perturbed_partition: stable_image3   3 points
+ok   fig:perturbed_partition: stable_image4   6 points
+ok   fig:perturbed_partition: stable_image5   10 points
+ok   fig:perturbed_partition: stable_image6   10 points
+ok   fig:perturbed_partition: stable_image7   6 points
+ok   fig:perturbed_partition: stable_image8   3 points
+ok   fig:perturbed_partition: stable_image9   13 points
+ok   fig:perturbed_partition: stable_image10   2 points
+ok   fig:perturbed_partition: stable_image11   5 points
+ok   fig:perturbed_partition: image_Q1   11 points
+ok   points of the image of the stable line converge to 0   5.9e-07
+ok   n = 4: 45 points, all of period 4, and the group of the text
+ok   n = 4: the marked orbit   (1/15,2/15) (4/15,1/5) (11/15,7/15) (14/15,1/5)
+ok   n = 5: 121 points, all of period 5, and the group of the text
+ok   n = 5: the marked orbit   (1/11,3/11) (5/11,4/11) (3/11,9/11) (4/11,1/11) (9/11,5/11)
+ok   fig:cat_points: n4   45 points
+ok   fig:cat_points: orbit4   4 points
+ok   fig:cat_points: n5   121 points
+ok   fig:cat_points: orbit5   5 points
+ok   C^n - I = L_n B^n for odd n and F_n B^n (2B - I) for even n
+ok   fig:worst_case: golden   37 points
+ok   fig:worst_case: bernoulli   37 points
+ok   fig:worst_case: ising   37 points
+ok   S_G(eps) - mean is close to 2 sigma eps^(1/2) for small eps
+ok   2 sigma = 0.60, 0.92, 5.44
+ok   the infimum in (8.2) gives the same value
+ok   S_G(eps) is the maximum for eps >= 0.2406, 0.1783 and 0.0635
+ok   fig:cantor_average: one   241 points
+ok   fig:cantor_average: half   241 points
+ok   I(t/3) = 3^(-alpha) I(t) for t <= 1/2
+ok   range of the quotients   one: 0.3282 to 0.4000, at t = 1/2: 0.4000; half: 0.4232 to 0.5644, at t = 1/2: 0.5644
+ok   lower bound of the text for t = 3^(-n)/2: (1/4) 9^(-alpha)
+ok   fig:conjugacy_exponent: graph   721 points
+ok   fig:conjugacy_exponent: rise   181 points
+ok   fig:conjugacy_exponent: points   12 points
+ok   lower bound (2/a)(2 e_1 t)^(1/2) at the points t_n
+ok   psi(t e') - psi(0) lies between two multiples of t^(1/2)   2.639, 5.006
+ok   psi(By) = a psi(y) + cos(2 pi y_1) along the line
+ok   5 constants typed into the drawings
+all checks passed (5 figures, 1863 points)

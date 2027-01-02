@@ -1,0 +1,68 @@
+--- 1. Table 4
+   golden mean        D = 14.778  kappa = 0.98085149  closed formula 5.355e+12  var_0(u) 0.72361  2 sigma 0.59814
+   Bernoulli p=0.7    D = 17.241  kappa = 0.98356451  closed formula 6.967e+12  var_0(u) 1.00000  2 sigma 0.91652
+   Ising beta=1       D = 54.598  kappa = 0.99478062  closed formula 1.3e+16  var_0(u) 8.38906  2 sigma 5.43656
+ok   golden mean: var_0(u) = 1/(1+phi^-2)
+ok   Bernoulli: var_0(u) = 1, 2 sigma = 2 sqrt(0.21)
+ok   Ising: var_0(u) = 2/(1-tanh 1), sigma^2 = e^2
+ok   var_0(u) >= 2 sigma in the three examples
+--- 2. the worst case
+ok   golden mean, eps = 0.1: S - mean <= var_0(u) eps^(1/2)   S - mean = 0.192168, 2 sigma eps^(1/2) = 0.189148, best random 0.191912
+ok   golden mean, eps = 0.01: S - mean <= var_0(u) eps^(1/2)   S - mean = 0.060857, 2 sigma eps^(1/2) = 0.059814, best random 0.060660
+ok   golden mean, eps = 0.001: S - mean <= var_0(u) eps^(1/2)   S - mean = 0.019039, 2 sigma eps^(1/2) = 0.018915, best random 0.018971
+ok   golden mean: (S(eps) - mean)/eps^(1/2) -> 2 sigma   0.59827, 0.59815 -> 0.59814
+ok   Bernoulli p=0.7, eps = 0.1: S - mean <= var_0(u) eps^(1/2)   S - mean = 0.249750, 2 sigma eps^(1/2) = 0.289828, best random 0.220604
+ok   Bernoulli p=0.7, eps = 0.01: S - mean <= var_0(u) eps^(1/2)   S - mean = 0.088625, 2 sigma eps^(1/2) = 0.091652, best random 0.087289
+ok   Bernoulli p=0.7, eps = 0.001: S - mean <= var_0(u) eps^(1/2)   S - mean = 0.028705, 2 sigma eps^(1/2) = 0.028983, best random 0.027599
+ok   Bernoulli p=0.7: (S(eps) - mean)/eps^(1/2) -> 2 sigma   0.91625, 0.91649 -> 0.91652
+ok   Ising beta=1, eps = 0.01: S - mean <= var_0(u) eps^(1/2)   S - mean = 0.523313, 2 sigma eps^(1/2) = 0.543656, best random 0.473033
+ok   Ising beta=1, eps = 0.001: S - mean <= var_0(u) eps^(1/2)   S - mean = 0.171287, 2 sigma eps^(1/2) = 0.171919, best random 0.165365
+ok   Ising beta=1: (S(eps) - mean)/eps^(1/2) -> 2 sigma   5.43654, 5.43656 -> 5.43656
+ok   no random Markov measure exceeds the formula   largest fraction reached 0.9987
+--- 3. the Cantor set
+ok   alpha = 0.3, t = 3^-1/2: mean of dist^alpha >= (t/9)^alpha/4   3.9818e-01 >= 7.5548e-02
+ok   alpha = 0.3, t = 3^-3/2: mean of dist^alpha >= (t/9)^alpha/4   2.0597e-01 >= 3.9080e-02
+ok   alpha = 0.3, t = 3^-5/2: mean of dist^alpha >= (t/9)^alpha/4   1.0656e-01 >= 2.0215e-02
+ok   alpha = 0.6, t = 3^-1/2: mean of dist^alpha >= (t/9)^alpha/4   1.7761e-01 >= 2.2830e-02
+ok   alpha = 0.6, t = 3^-3/2: mean of dist^alpha >= (t/9)^alpha/4   4.7523e-02 >= 6.1088e-03
+ok   alpha = 0.6, t = 3^-5/2: mean of dist^alpha >= (t/9)^alpha/4   1.2711e-02 >= 1.6346e-03
+ok   alpha = 1.0, t = 3^-1/2: mean of dist^alpha >= (t/9)^alpha/4   6.6666e-02 >= 4.6296e-03
+ok   alpha = 1.0, t = 3^-3/2: mean of dist^alpha >= (t/9)^alpha/4   7.4065e-03 >= 5.1440e-04
+ok   alpha = 1.0, t = 3^-5/2: mean of dist^alpha >= (t/9)^alpha/4   8.2212e-04 >= 5.7156e-05
+--- 4. the derivative of the pressure along a family
+ok   n = 4 (45 points): derivative of (1/n) log Z_n(f_t, Phi) = integral of dPhi(X)   0.14790363 and 0.14790363
+ok   n = 6 (320 points): derivative of (1/n) log Z_n(f_t, Phi) = integral of dPhi(X)   0.13802402 and 0.13802403
+ok   n = 8 (2205 points): derivative of (1/n) log Z_n(f_t, Phi) = integral of dPhi(X)   0.14353683 and 0.14353683
+ok   X(f x) = Df X(x) + Y(f x)
+--- 5. the exponent of the conjugacy
+ok   u(t_n) >= (2/a)(2|e_1|t_n)^(log a/log b) for n = 1..40   smallest quotient 2.60974, exponent 0.5
+--- 6. the pressure gap
+ok   pressure gap >= lower bound for 356 words   smallest quotient gap/bound = 1.324
+--- 7. Gibbs constants from specification (golden mean shift, words in place of Bowen balls)
+ok   the Gibbs quotients lie between the two constants   [0.4472, 1.1708] in [0.2361, 2.6180]
+ok   the Gibbs quotients lie between the two constants   [0.2257, 2.4999] in [0.0004, 495.1127]
+--- 8. Table 3
+ok   32 phi^2 = 83.8 (rounded up)   83.77709
+ok   pi phi^2 in [8.22, 8.23], 4 phi^2 in [10.47, 10.48]   ('8.224796', '10.47214')
+ok   1/(1 - phi^-2) = phi
+ok   |(I - C)^-1 e_s| = phi
+ok   kappa^(1/2) > 0.998 for theta^(1/2) = 1/phi, N = 3, M_A = 2   0.99861731
+ok   log(1/rho_0) < 3.1e-4   0.000303031
+--- 9. Proposition 8.13: maps near the automorphism f_C
+ok   a^2 + b^2 = 1
+  Gamma_0 = 2.634831, Gamma_1 = 2.676270, sum 5.311100 (closed form 5.311100), c_0 = 2.655631
+ok   sum of the bounds
+ok   c_0 <= 2.7
+ok   the coding in the coordinates (u, s) commutes with f_B   orientation -1
+ok   the Parry measure has the entropy 2 log phi and the weights sum to 1
+ok   mean of the characters for the Lebesgue measure   5.6e-09
+  largest quotient |int G dnu - int G dvol| / (|G|_1 (2 log phi - h)^(1/2)) found: 0.3595, bound 2.6556
+ok   Proposition 8.13(a) for 400 Markov measures and 9 functions
+ok   slope of the unstable direction <= 0.64 eps   0.6326806877917805
+ok   2 log phi - h <= 0.383 eps   0.3821197069073853
+ok   6 eps + 2.7 (0.383 eps)^(1/2) <= 2 eps^(1/2)   1.813275241449174
+  delta = 5.63e-04: largest mean 1.9e-05 (statistical error about 3e-5), 2 delta^(1/2) = 0.0474
+ok   means below the bound
+  delta = 5.00e-02: largest mean 2.9e-03 (statistical error about 3e-5), 2 delta^(1/2) = 0.4472
+ok   means below the bound
+FAILURES: none
