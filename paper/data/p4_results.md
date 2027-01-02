@@ -6,31 +6,31 @@
 | Sec. 6 | eigenvalues of C are phi^2 and phi^{-2} |  | SymPy: [3/2 - sqrt(5)/2, sqrt(5)/2 + 3/2] | OK |
 | Sec. 6 | phi^2 | 2.6180... | 2.61803398874989 | OK |
 | Sec. 6 and Table 2 | phi^{-2} | 0.3819... | 0.381966011250105 | OK |
-| Table 2 | hyperbolicity constant lambda_0 = phi^{-2} | 0.3819\ldots | 0.381966011250105 | OK |
-| Table 2 | Lipschitz constant L = phi^2 | 2.6180\ldots | 2.61803398874989 | OK |
+| Table 2 | hyperbolicity constant lambda_0 = phi^{-2} | 0.3819... | 0.381966011250105 | OK |
+| Table 2 | Lipschitz constant L = phi^2 | 2.6180... | 2.61803398874989 | OK |
 | Prop. 6.1(b) | r_0 = rho_0/(2L) = 1/(10 phi^2) |  | convention r_0 = rho_0/(2L) of Sec. 2.1 | OK |
 | Prop. 6.1(b) | alpha_* = rho_0/2 = 1/10 and delta_* = r_0/2 = 1/(20 phi^2) |  | mpmath | OK |
 | Prop. 6.1(b) | beta_* = min{delta_*/sqrt2, 3 alpha_*/(1-lambda)} = delta_*/sqrt2 for every lambda in (phi^{-2}, 1) |  | 3 alpha_*/(1-lambda) >= 0.3 > delta_*/sqrt2 = 0.0135045 | OK |
 | Prop. 6.1(b) | beta_* = 1/(20 sqrt2 phi^2) | 0.01350... | 0.0135045378368863 | OK |
-| Table 2 | expansiveness constant beta_* | 0.01350\ldots | 0.0135045378368863 | OK |
+| Table 2 | expansiveness constant beta_* | 0.01350... | 0.0135045378368863 | OK |
 | Prop. 6.1(b), proof | 2 rho_0 = 2/5 < 1/2 (injectivity radius of the flat torus) |  | exact | OK |
 | Prop. 6.2 | (1 - lambda') beta_*/12 = (1 - lambda')/(240 sqrt2 phi^2) |  | mpmath | OK |
-| Sec. 6 and Prop. 6.2 | 1/(480 sqrt2 phi^2) | 5.62\ldots\cdot10^{-4} | 0.00056268907653693 | OK |
-| Table 2 | stability threshold (480 sqrt2 phi^2)^{-1} | 5.62\ldots\times10^{-4} | 0.00056268907653693 | OK |
+| Sec. 6 and Prop. 6.2 | 1/(480 sqrt2 phi^2) | 5.62... · 10<sup>−4</sup> | 0.00056268907653693 | OK |
+| Table 2 | stability threshold (480 sqrt2 phi^2)^{-1} | 5.62... · 10<sup>−4</sup> | 0.00056268907653693 | OK |
 | Prop. 6.2 | for lambda' = 1/2 and eps <= 1/(480 sqrt2 phi^2): 3 eps < lambda' - phi^{-2} |  | 3 eps = 0.001688 < 0.118 | OK |
 | Prop. 6.2 | 3 eps/(1 - lambda') = 6 eps for lambda' = 1/2 |  | exact | OK |
 | Sec. 6 and Prop. 6.2 | gamma = log2/(2 log phi) | 0.7202... | 0.720210045206278 | OK |
-| Table 2 | Hoelder exponent log2/(2 log phi) | 0.7202\ldots | 0.720210045206278 | OK |
+| Table 2 | Hoelder exponent log2/(2 log phi) | 0.7202... | 0.720210045206278 | OK |
 | Prop. 3.3, eq. (29), for f_C | gamma = log(1/lambda')/log L with L = phi^2 lies in (0,1) for lambda' in (phi^{-2}, 1) |  | mpmath | OK |
 | Sec. 6.3 | A_C derived from A for the words 00, 01, 10 equals [[1,1,1],[1,1,0],[1,1,1]] |  | words ['00', '01', '10'] | OK |
 | Sec. 6.3 | eigenvalues of A_C are phi^2, phi^{-2}, 0 |  | SymPy: [3/2 - sqrt(5)/2, sqrt(5)/2 + 3/2, 0] | OK |
 | Sec. 6.3 | mixing time of A_C is 2 (A_C has a zero entry, A_C^2 > 0) |  | [[3, 3, 2], [2, 2, 1], [3, 3, 2]] | OK |
 | Sec. 6.3 | phi^{-2} A_C^T has eigenvalues 1, phi^{-4}, 0 |  | SymPy, exact | OK |
 | Sec. 6.3 | phi^{-4} | 0.1458... | 0.145898033750315 | OK |
-| Table 2 | second eigenvalue phi^{-4} | 0.1458\ldots | 0.145898033750315 | OK |
+| Table 2 | second eigenvalue phi^{-4} | 0.1458... | 0.145898033750315 | OK |
 | Sec. 6.3 | coding bound sqrt2 a phi^{-2N}: a = phi (phi^2+1)^{-1/2} (Part III, Prop. 10.2(d) with 2N) |  | SymPy | OK |
 | Prop. 6.3(a) | h_top(f_C) = 2 log phi | 0.9624... | 0.962423650119207 | OK |
-| Table 2 | topological entropy 2 log phi | 0.9624\ldots | 0.962423650119207 | OK |
+| Table 2 | topological entropy 2 log phi | 0.9624... | 0.962423650119207 | OK |
 | Prop. 6.3(c) | (1 + phi^2)^{-1} | 0.2763... | 0.276393202250021 | OK |
 | Prop. 6.3(c) | vol(B_n(x,eps))/exp(S_n phi^u) lies in [2 phi^2 eps^2, 4 phi^2 eps^2] (adaptive quadrature of the area of K_n) |  | eps=0.01, n=1: 3.14159 phi^2 eps^2; eps=0.01, n=8: 4.0 phi^2 eps^2; eps=0.1, n=1: 3.14159 phi^2 eps^2; eps=0.1, n=8: 4.0 phi^2 eps^2; eps=0.27, n=1: 3.14159 phi^2 eps^2; eps=0.27, n=8: 4.0 phi^2 eps^2 | OK (the ratio tends to pi phi^2 eps^2 at n = 1 and to 4 phi^2 eps^2 (times a factor < 1) as n grows) |
 | Prop. 6.3(c), proof | /l/ <= (phi^2 + 1) eps < 1 exactly when eps < (1 + phi^2)^{-1}; //C// = phi^2 |  | definition | OK |
