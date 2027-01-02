@@ -1,8 +1,21 @@
 # SRB measures and transfer operators
 
-Programs, data and figures for the paper
+The paper with its programs, data, tables and figures
 
-> Abdoulaye Thiam, **Transfer Operators with Spectral Gap, SRB Measures, the Pesin Formula, Volume Lemmas, and Sharp Stability Estimates for Axiom A Diffeomorphisms**, preprint, 2026. Part IV of a six-part series on the thermodynamic formalism of hyperbolic dynamical systems. A first version is [arXiv:2604.18929](https://arxiv.org/abs/2604.18929).
+> Abdoulaye Thiam, **Transfer Operators with Spectral Gap, SRB Measures, the Pesin Formula, Volume Lemmas, and Sharp Stability Estimates for Axiom A Diffeomorphisms**, preprint, January 2027. Part IV of a six-part series on the thermodynamic formalism of hyperbolic dynamical systems.
+>
+> **[Open the paper (PDF, 120 pages)](paper/Thiam_2027_Part_IV_Transfer_Operators_and_SRB_Measures_for_Axiom_A_Diffeomorphisms.pdf)**
+
+| | |
+|:---|:---|
+| **Comments** | 120 pages, 13 figures, 4 tables. Part IV of a six-part series. This version of January 2027 is newer than the versions on arXiv |
+| **Key words and phrases** | SRB measures, transfer operators, stability of hyperbolic sets, Gibbs measures, volume lemma, spectral gap |
+| **Subjects** | Dynamical Systems (math.DS); Mathematical Physics (math-ph); Probability (math.PR) |
+| **MSC classes** | 37D20, 37A25, 37C20, 37C40, 37D35 |
+| **Cite as** | [arXiv:2604.18929](https://arxiv.org/abs/2604.18929) [math.DS] |
+| **DOI** | [10.48550/arXiv.2604.18929](https://doi.org/10.48550/arXiv.2604.18929) |
+| **ResearchGate** | [researchgate.net/publication/404203456](https://www.researchgate.net/publication/404203456) |
+| **License** | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
 
 Author: Abdoulaye Thiam, School of Mathematics and Natural Sciences, Allen University, Columbia, SC 29204, USA, athiam@allenuniversity.edu
 
@@ -11,9 +24,6 @@ Author: Abdoulaye Thiam, School of Mathematics and Natural Sciences, Allen Unive
 ## Abstract of the paper
 
 This Part carries the thermodynamic formalism of subshifts of finite type of Part I over to basic sets of diffeomorphisms, by means of the Markov coding of Part III. The main theorems of the classical theory are proved with closed formulas for their constants: the stability of hyperbolic sets, the spectral gap of the transfer operator of a Hölder potential, the equivalence of three characterizations of its Gibbs measure, the volume lemmas of Bowen and Ruelle for diffeomorphisms of class C^(1+β), the characterization of attractors, and the entropy formula for Sinai-Ruelle-Bowen measures. These constants are uniform, but far from sharp. The new results concern optimal exponents and better constants. If a Hölder potential φ is known up to an error ε in the uniform norm, the largest possible error of the average of a Hölder function G with respect to its equilibrium state is given by an exact formula. It is asymptotic to 2σ_φ(G)ε^(1/2), where σ_φ²(G) is the asymptotic variance. If the diffeomorphism is perturbed, and the perturbation has the size ε in the C¹ distance, the averages of functions with Hölder exponent α change by at most a constant times ε^α(log(1/ε))^(1/2), and the exponent α is the best possible. For attractors this compares the time averages of a system with those of an approximate model. We compute the derivative of the pressure along a family of diffeomorphisms. We prove the Gibbs property on Bowen balls with constants which depend on the regularity of the potential and on the gaps in the specification property, but not on a Markov partition, and we bound the rate of equidistribution of weighted periodic orbits. This is Part IV of a six-part series on the thermodynamic formalism of hyperbolic dynamical systems.
-
-**Key words:** SRB measures, transfer operators, stability of hyperbolic sets, Gibbs measures, volume lemma, spectral gap.  
-**MSC 2020:** 37D20, 37A25, 37C20, 37C40, 37D35.
 
 ## What is computed here
 
@@ -104,6 +114,10 @@ Lyapunov exponents of the SRB measure of f_δ (simulation, standard errors below
 
 | File | Contents |
 |---|---|
+| [`paper/Thiam_2027_Part_IV_Transfer_Operators_and_SRB_Measures_for_Axiom_A_Diffeomorphisms.pdf`](paper/Thiam_2027_Part_IV_Transfer_Operators_and_SRB_Measures_for_Axiom_A_Diffeomorphisms.pdf) | The paper, version of January 2027, 120 pages |
+| [`paper/figures/`](paper/figures/) | The 13 figures and the 4 tables of the paper as pictures |
+| [`paper/programs/`](paper/programs/) | The programs that are named in the paper |
+| [`paper/data/`](paper/data/) | What these programs print, and the coordinates of the curves in the figures of the paper |
 | `srb_measures.py` | All computations: orbits and densities, Lyapunov exponents, conjugacy, Bowen balls, periodic points, largest change of averages, Cantor set, function ψ |
 | `make_data.py` | Writes the tables of `data/` |
 | `figures.py` | Draws the figures of `figures/` |
@@ -134,14 +148,14 @@ python check_tables.py        # compares with the paper
 
 ## The six Parts
 
-| Part | Title | Programs and data |
-|---|---|---|
-| I | Equivalent Characterizations, Limit Theorems, and Sharp Stability Estimates for Gibbs Measures on Subshifts of Finite Type with Explicit Constants | [Gibbs-Measures-Explicit-Constants](https://github.com/Abdoulaye2210/Gibbs-Measures-Explicit-Constants) |
-| II | The Convex-Analytic Structure of Topological Pressure, Variational Principles, Equilibrium States, and Phase Transitions in the Thermodynamic Formalism of Dynamical Systems | [Topological-Pressure-and-Phase-Transitions](https://github.com/Abdoulaye2210/Topological-Pressure-and-Phase-Transitions) |
-| III | From Uniform Hyperbolicity to Symbolic Dynamics through Shadowing, Markov Partitions, and the Coding of Axiom A Diffeomorphisms with Explicit Constants | [Shadowing-and-Markov-Partitions](https://github.com/Abdoulaye2210/Shadowing-and-Markov-Partitions) |
-| IV | Transfer Operators with Spectral Gap, SRB Measures, the Pesin Formula, Volume Lemmas, and Sharp Stability Estimates for Axiom A Diffeomorphisms | this repository |
-| V | Statistical Limit Theorems for Axiom A Diffeomorphisms, from Exponential Mixing to the Central Limit Theorem, Large Deviations, and Concentration Inequalities | [Limit-Theorems-for-Axiom-A-Diffeomorphisms](https://github.com/Abdoulaye2210/Limit-Theorems-for-Axiom-A-Diffeomorphisms) |
-| VI | Livšic Rigidity, Dimension and Multifractal Analysis, Conditional Measures, and Fluctuation Theorems with the Gallavotti-Cohen Symmetry for Axiom A Diffeomorphisms | [Multifractal-Analysis-and-Fluctuation-Theorems](https://github.com/Abdoulaye2210/Multifractal-Analysis-and-Fluctuation-Theorems) |
+| Part | Title | Paper | Programs and data |
+|---|---|---|---|
+| I | Equivalent Characterizations, Limit Theorems, and Sharp Stability Estimates for Gibbs Measures on Subshifts of Finite Type with Explicit Constants | [PDF](https://github.com/Abdoulaye2210/Gibbs-Measures-Explicit-Constants/blob/main/paper/Thiam_2027_Part_I_Gibbs_Measures_on_Subshifts_of_Finite_Type.pdf) | [Gibbs-Measures-Explicit-Constants](https://github.com/Abdoulaye2210/Gibbs-Measures-Explicit-Constants) |
+| II | The Convex-Analytic Structure of Topological Pressure, Variational Principles, Equilibrium States, and Phase Transitions in the Thermodynamic Formalism of Dynamical Systems | [PDF](https://github.com/Abdoulaye2210/Topological-Pressure-and-Phase-Transitions/blob/main/paper/Thiam_2027_Part_II_Topological_Pressure_Equilibrium_States_and_Phase_Transitions.pdf) | [Topological-Pressure-and-Phase-Transitions](https://github.com/Abdoulaye2210/Topological-Pressure-and-Phase-Transitions) |
+| III | From Uniform Hyperbolicity to Symbolic Dynamics through Shadowing, Markov Partitions, and the Coding of Axiom A Diffeomorphisms with Explicit Constants | [PDF](https://github.com/Abdoulaye2210/Shadowing-and-Markov-Partitions/blob/main/paper/Thiam_2027_Part_III_Shadowing_Markov_Partitions_and_Coding_of_Axiom_A_Diffeomorphisms.pdf) | [Shadowing-and-Markov-Partitions](https://github.com/Abdoulaye2210/Shadowing-and-Markov-Partitions) |
+| IV | Transfer Operators with Spectral Gap, SRB Measures, the Pesin Formula, Volume Lemmas, and Sharp Stability Estimates for Axiom A Diffeomorphisms | [PDF](paper/Thiam_2027_Part_IV_Transfer_Operators_and_SRB_Measures_for_Axiom_A_Diffeomorphisms.pdf) | this repository |
+| V | Statistical Limit Theorems for Axiom A Diffeomorphisms, from Exponential Mixing to the Central Limit Theorem, Large Deviations, and Concentration Inequalities | [PDF](https://github.com/Abdoulaye2210/Limit-Theorems-for-Axiom-A-Diffeomorphisms/blob/main/paper/Thiam_2027_Part_V_Statistical_Limit_Theorems_for_Axiom_A_Diffeomorphisms.pdf) | [Limit-Theorems-for-Axiom-A-Diffeomorphisms](https://github.com/Abdoulaye2210/Limit-Theorems-for-Axiom-A-Diffeomorphisms) |
+| VI | Livšic Rigidity, Dimension and Multifractal Analysis, Conditional Measures, and Fluctuation Theorems with the Gallavotti-Cohen Symmetry for Axiom A Diffeomorphisms | [PDF](https://github.com/Abdoulaye2210/Multifractal-Analysis-and-Fluctuation-Theorems/blob/main/paper/Thiam_2027_Part_VI_Livsic_Rigidity_Multifractal_Analysis_and_Fluctuation_Theorems.pdf) | [Multifractal-Analysis-and-Fluctuation-Theorems](https://github.com/Abdoulaye2210/Multifractal-Analysis-and-Fluctuation-Theorems) |
 
 ## Citation
 
@@ -150,10 +164,11 @@ python check_tables.py        # compares with the paper
   author = {Abdoulaye Thiam},
   title  = {Transfer Operators with Spectral Gap, SRB Measures, the Pesin Formula, Volume Lemmas, and Sharp Stability Estimates for Axiom A Diffeomorphisms},
   year   = {2026},
-  note   = {Part IV of a six-part series on the thermodynamic formalism of hyperbolic dynamical systems. Preprint},
+  note   = {Part IV of a six-part series on the thermodynamic formalism of hyperbolic dynamical systems. Preprint, version of January 2027},
+  doi    = {10.48550/arXiv.2604.18929},
   eprint = {2604.18929},
   archivePrefix = {arXiv}
 }
 ```
 
-© 2026 Abdoulaye Thiam. The programs, the data, the tables and the figures of this repository are under the [Creative Commons Attribution 4.0 International license](https://creativecommons.org/licenses/by/4.0/) (CC BY 4.0), see the file `LICENSE`. Everybody may use, change and share them, on the condition that the author is named.
+© 2026 Abdoulaye Thiam. The paper, the programs, the data, the tables and the figures of this repository are under the [Creative Commons Attribution 4.0 International license](https://creativecommons.org/licenses/by/4.0/) (CC BY 4.0), see the file `LICENSE`. Everybody may use, change and share them, on the condition that the author is named.
