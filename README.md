@@ -67,7 +67,7 @@ The paper carries the thermodynamic formalism over to Axiom A diffeomorphisms. T
 
 <p align="center"><img src="figures/cantor_translation.png" width="900" alt="Construction of the Cantor set and the log-periodic change of an average under translation"></p>
 
-**Figure 8.** The exponent $`\alpha`$ is the best possible (Example 8.5). (a) The middle-third Cantor set $`C`$ and the distances of the points of $`C + 1/18`$ from $`C`$. (b) When the system is translated by $`t`$, the average of $`\operatorname{dist}(\cdot , C)^{\alpha}`$ changes by $`t^{\alpha}`$ times a function of $`\log\,t`$ with the period $`\log\,3`$.
+**Figure 8.** The exponent $`\alpha`$ is the best possible (Example 8.5). (a) The middle-third Cantor set $`C`$ and the distances of the points of $`C + 1/18`$ from $`C`$. (b) When the system is translated by $`t`$, the average of $`\mathrm{dist}(\cdot , C)^{\alpha}`$ changes by $`t^{\alpha}`$ times a function of $`\log\,t`$ with the period $`\log\,3`$.
 
 <p align="center"><img src="figures/weierstrass_conjugacy.png" width="900" alt="A conjugacy that is only Hölder continuous, on the torus and along the unstable line"></p>
 
@@ -88,7 +88,7 @@ Constants of the automorphism $`f_{C}`$ with the matrix $`\left(\begin{smallmatr
 | Hölder exponent of the conjugacy | $`\log\,2/(2\,\log\,\varphi) = 0.7202\dots`$ |
 | topological entropy | $`2\,\log\,\varphi = 0.9624\dots`$ |
 | second eigenvalue on functions of one symbol | $`\varphi^{-4} = 0.1458\dots`$ |
-| volume of Bowen balls, $`\varepsilon^{-2} \operatorname{vol}(B_{n}) e^{-S_{n}\varphi^{u}}`$ | between 8.22 and 10.48 |
+| volume of Bowen balls, $`\varepsilon^{-2} \mathrm{vol}(B_{n}) e^{-S_{n}\varphi^{u}}`$ | between 8.22 and 10.48 |
 | points of period $`n`$ | $`\varphi^{2n} + \varphi^{-2n} - 2`$ |
 
 The law of the largest change of an average, $`2\sigma\varepsilon^{1/2}`$ (from Table 4 and Section 8.1):
